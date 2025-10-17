@@ -1,0 +1,36 @@
+{
+  "accountAssociation": {
+    "header": "",
+    "payload": "",
+    "signature": ""
+  },
+  "frame": {
+    "version": "1",
+    "name": "Froggy Runner",
+    "iconUrl": "https://0co.to/images/zara-2.png",
+    "homeUrl": "https://74e8434f-2aca-44db-8e3d-be26fa699b4b.vercel.app",
+    "imageUrl": "https://74e8434f-2aca-44db-8e3d-be26fa699b4b.vercel.app/image.png",
+    "splashImageUrl": "https://74e8434f-2aca-44db-8e3d-be26fa699b4b.vercel.app/splash.png",
+    "splashBackgroundColor": "#000000",
+    "webhookUrl": "https://74e8434f-2aca-44db-8e3d-be26fa699b4b.vercel.app/api/webhook",
+    "subtitle": "Built with Zara",
+    "description": "Froggy Runner is a Base Mini App built with Zara.",
+    "screenshotUrls": [
+      "https://74e8434f-2aca-44db-8e3d-be26fa699b4b.vercel.app/screenshot1.png",
+      "https://74e8434f-2aca-44db-8e3d-be26fa699b4b.vercel.app/screenshot2.png"
+    ],
+    "primaryCategory": "social",
+    "tags": [
+      "base",
+      "miniapp",
+      "onchainkit"
+    ],
+    "heroImageUrl": "https://74e8434f-2aca-44db-8e3d-be26fa699b4b.vercel.app/hero.png",
+    "tagline": "Froggy Runner",
+    "buttonTitle": "Open mini app",
+    "ogTitle": "Froggy Runner",
+    "ogDescription": "Froggy Runner is a Base Mini App built with Zara.",
+    "ogImageUrl": "https://74e8434f-2aca-44db-8e3d-be26fa699b4b.vercel.app/og-image.png",
+    "castShareUrl": "https://warpcast.com/~/compose?text=Check+out+Froggy%20Runner+at+https%3A%2F%2F74e8434f-2aca-44db-8e3d-be26fa699b4b.vercel.app"
+  }
+}
